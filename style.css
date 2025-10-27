@@ -1,0 +1,90 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    height: 100vh;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+ul {
+    text-align: start;
+    list-style-type: none;
+    padding: 0;
+
+
+#task {
+    padding: 0;
+    border: none;
+}
+}
+li {
+
+    border:  2px solid rgb(215, 236, 253);
+    border-radius: 5px;
+    margin-bottom: 10px;
+    padding: 5px;
+    
+}
+li span {
+    width: 80%;
+    
+}
+.icon-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.article {
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 0px 20px rgba(104, 118, 121, 0.35);
+    width: 50%;
+
+}
+
+.article input {
+    border-radius: 5px;
+    padding: 8px;
+    border:  2px solid rgb(163, 180, 194);
+    width: 80%;
+}
+
+.article input::placeholder {
+    color: rgba(163, 180, 194, 0.7);
+}
+
+.article h1 {
+    color: rgb(22, 105, 178);
+}
+
+
+.btn {
+    background-color: rgb(56, 128, 243);
+    border-radius: 5px;
+    border: none;
+    color: white;
+    padding: 10px;
+    width: 100px;
+    height: 100%;
+
+}
+
+.btn:hover {
+    background-color: rgb(18, 82, 185);
+
+}
+
+.task {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
